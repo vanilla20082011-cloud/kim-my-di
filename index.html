@@ -1,148 +1,160 @@
 <!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8">
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>TIỆM VÀNG KIM MỸ DI – Mẫu trang sức</title>
+<meta name="claude:search" content="Trang giới thiệu mẫu trang sức của tiệm vàng Kim Mỹ Di. Xem bộ sưu tập nhẫn, dây chuyền, lắc tay, bông tai và charm, lọc theo loại, mở chi tiết từng mẫu và liên hệ tiệm qua Zalo hoặc điện thoại. Phong cách sang trọng, nữ tính với tông trắng kem và vàng champagne.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tiệm Vàng Kim Mỹ Di – Uy tín làm nên thương hiệu – Chất lượng vẹn tròn niềm tin.</title>
-<meta name="claude:search" content="Website thương mại điện tử của Tiệm Vàng Kim Mỹ Di: tự thiết kế vòng tay charm bằng kéo thả, tính giá tự động, giỏ hàng, gửi thiết kế cho cửa hàng và trang quản trị. Phong cách sang trọng, trắng kem và vàng champagne. Giống một trình tạo vòng charm (charm bracelet builder).">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Be+Vietnam+Pro:wght@300;400;500&display=swap">
 <style>
-:root{--bg:#fbf7ef;--card:#fff;--ink:#3b3226;--mut:#8a7d6b;--gold:#c9a24b;--g2:#efe0b8;--line:#eadfc8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1812;--card:#26201a;--ink:#f3ead8;--mut:#b5a68d;--line:#3a3126;--g2:#4a3d22}}
-:root[data-theme="dark"]{--bg:#1c1812;--card:#26201a;--ink:#f3ead8;--mut:#b5a68d;--line:#3a3126;--g2:#4a3d22}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Montserrat,system-ui,sans-serif}
-h1,h2,h3,.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;margin:0}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:10px 16px;flex-wrap:wrap}
-.logo{font-size:20px;letter-spacing:.08em;color:var(--gold);cursor:pointer;line-height:1.1}.logo small{display:block;font:500 9px Montserrat;letter-spacing:.3em;color:var(--mut)}
-nav{display:flex;gap:4px;flex:1;overflow-x:auto}nav a{padding:6px 10px;border-radius:20px;color:var(--ink);text-decoration:none;white-space:nowrap;font-size:13px;cursor:pointer}nav a.on,nav a:hover{background:var(--g2)}
-.btn{background:linear-gradient(135deg,#d9b860,#b8912f);color:#fff;border:0;border-radius:26px;padding:10px 20px;font:600 13px Montserrat;letter-spacing:.06em;cursor:pointer}
-.btn.o{background:none;color:var(--gold);border:1px solid var(--gold)}.btn.s{padding:6px 12px;font-size:12px}.btn:disabled{opacity:.4}
-main{max-width:1240px;margin:0 auto;padding:18px 16px 60px}section{margin:34px 0}h2{font-size:30px;text-align:center;margin-bottom:16px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;background:linear-gradient(135deg,var(--g2),var(--card));border-radius:22px;padding:30px}
-.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.05}.hero p{color:var(--mut)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.card,.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center;color:var(--ink);font:inherit}
-.tile{cursor:grab;display:flex;flex-direction:column;align-items:center;gap:2px}.tile:disabled{opacity:.4}.tile:hover{border-color:var(--gold)}.tile svg{width:56px;height:56px}.tile b{font-size:12px}small{color:var(--mut);font-size:11px}
-.pre{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.pre svg{width:100%;height:auto}
-.steps{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}.steps button{flex:1;min-width:92px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px;font:500 11px Montserrat;cursor:pointer}.steps button.on{background:var(--gold);color:#fff}
-#dz{display:grid;grid-template-columns:290px 1fr 310px;gap:14px;align-items:start}
-.pn{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}.pn h3{font-size:20px;margin:6px 0}
-.chips{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0}.chip{border:1px solid var(--line);background:none;color:var(--ink);border-radius:16px;padding:3px 9px;font:11px Montserrat;cursor:pointer}.chip.on{background:var(--gold);color:#fff;border-color:var(--gold)}
-.lib{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-height:430px;overflow:auto}.lib .tile{padding:5px}.lib small{font-size:9px}
-.opt{display:flex;gap:6px;flex-wrap:wrap}.sw{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);cursor:pointer}.sw.on{border-color:var(--ink)}
-#cvw{background:radial-gradient(circle,var(--card),var(--bg));border:1px solid var(--line);border-radius:16px;padding:8px;position:sticky;top:70px}#cv{width:100%;max-height:70vh;touch-action:none;display:block}
-.ch{cursor:grab}.ch.sel{filter:drop-shadow(0 0 5px #c9a24b)}.tb{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:6px}
-.row{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px dashed var(--line);font-size:12px}.row svg{width:30px;height:30px}.row div{flex:1}.x{border:0;background:none;color:var(--mut);cursor:pointer;font-size:15px}
-.tot{font:600 26px "Cormorant Garamond",serif;color:var(--gold);text-align:right;margin:8px 0}
-input,select,textarea{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;margin:3px 0}
-table{width:100%;border-collapse:collapse;font-size:12px}td,th{border-bottom:1px solid var(--line);padding:4px;text-align:left}td input{padding:4px;margin:0}
-dialog{border:1px solid var(--gold);border-radius:16px;background:var(--card);color:var(--ink);max-width:420px;width:92%}
-#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 18px;border-radius:20px;font-size:13px;opacity:0;transition:.3s;pointer-events:none;z-index:99}#toast.on{opacity:1}
-@media(max-width:860px){.hero{grid-template-columns:1fr;padding:18px}#dz{grid-template-columns:1fr}#cvw{position:static}.lib{grid-template-columns:repeat(3,1fr)}
-#dz .blk{display:none}#dz[data-t="1"] #b1,#dz[data-t="2"] #b2,#dz[data-t="5"] #b5{display:block}#dz{display:flex;flex-direction:column}#cvw{order:-1}}
-</style></head><body>
-<header><div class="logo" onclick="go('home')">TIỆM VÀNG KIM MỸ DI<small>CHARM · JEWELRY</small></div>
-<nav id="nav"></nav><button class="btn s" onclick="go('cart')">Giỏ hàng (<span id="cc">0</span>)</button></header>
-<main id="app"></main><dialog id="dlg"></dialog><div id="toast"></div>
+:root{
+  --bg:#FBF8F1; --surface:#FFFFFF; --ink:#3B3022; --muted:#7A6D5B;
+  --champagne:#E9D8B4; --gold:#B8903A; --gold-d:#8F6C22; --line:#E8DDC6;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#1D1913;--surface:#27221A;--ink:#F3EBDA;--muted:#B9AC95;--champagne:#4A3E26;--gold:#D4AE5E;--gold-d:#E6C57E;--line:#3C3425;}
+}
+:root[data-theme="dark"]{--bg:#1D1913;--surface:#27221A;--ink:#F3EBDA;--muted:#B9AC95;--champagne:#4A3E26;--gold:#D4AE5E;--gold-d:#E6C57E;--line:#3C3425;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 "Be Vietnam Pro",system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;margin:0;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.logo{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:20px;letter-spacing:.04em;color:var(--gold-d)}
+nav a{text-decoration:none;margin-left:20px;font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--gold-d)}
+.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,7vw,76px);font-style:italic;color:var(--ink)}
+.hero p{max-width:46ch;color:var(--muted);margin:20px 0 28px}
+.btn{display:inline-block;background:var(--gold);color:#fff;border:0;padding:13px 28px;font:500 14px "Be Vietnam Pro",sans-serif;cursor:pointer;text-decoration:none;border-radius:2px}
+.btn:hover{background:var(--gold-d)}
+.btn.ghost{background:transparent;color:var(--gold-d);border:1px solid var(--gold);margin-left:10px}
+.btn.ghost:hover{background:var(--champagne)}
+.ring-art{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--champagne),transparent 70%),var(--surface);border:1px solid var(--line);display:grid;place-items:center}
+.ring-art svg{width:62%}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 28px}
+.tab{background:transparent;border:1px solid var(--line);color:var(--muted);padding:8px 18px;font:400 14px "Be Vietnam Pro",sans-serif;cursor:pointer;border-radius:999px}
+.tab[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tab:focus-visible,.btn:focus-visible,.card:focus-visible,.x:focus-visible{outline:2px solid var(--gold-d);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px;padding-bottom:72px}
+.card{background:var(--surface);border:1px solid var(--line);text-align:left;padding:0;cursor:pointer;font:inherit;color:inherit;display:block;width:100%}
+.card:hover{border-color:var(--gold)}
+.thumb{aspect-ratio:1;display:grid;place-items:center;background:linear-gradient(160deg,var(--champagne),var(--surface))}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb svg{width:52%}
+.info{padding:14px 16px 18px}
+.info h3{font-size:21px}
+.info span{display:block;font-size:13px;color:var(--muted)}
+.price{margin-top:6px;color:var(--gold-d);font-weight:500;font-size:15px}
+.tag{display:inline-block;font-size:12px;background:var(--champagne);color:var(--gold-d);padding:2px 10px;border-radius:999px;margin-bottom:8px}
+dialog{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0;max-width:760px;width:calc(100% - 32px)}
+dialog::backdrop{background:rgba(30,22,10,.55)}
+.m{display:grid;grid-template-columns:1fr 1fr}
+.m .thumb{height:100%;aspect-ratio:auto;min-height:260px}
+.m .body{padding:28px 26px}
+.m h2{font-size:32px;margin-bottom:10px}
+.x{position:absolute;right:10px;top:8px;background:none;border:0;font-size:28px;color:var(--muted);cursor:pointer;line-height:1}
+.meta{margin:14px 0 20px;padding:0;list-style:none;font-size:14px;color:var(--muted)}
+.meta li{padding:6px 0;border-bottom:1px solid var(--line)}
+.cta{background:var(--surface);border-top:1px solid var(--line);padding:56px 0;text-align:center}
+.cta h2{font-size:38px;font-style:italic}
+.cta p{color:var(--muted);margin:12px 0 24px}
+footer{padding:22px 0;text-align:center;font-size:13px;color:var(--muted)}
+@media (max-width:720px){.hero{grid-template-columns:1fr;padding-top:40px}.ring-art{max-width:260px;margin:0 auto}.m{grid-template-columns:1fr}.m .thumb{min-height:200px}nav a{margin-left:12px}.btn.ghost{margin:10px 0 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">KIM MỸ DI</div>
+    <nav><a href="#mau">Bộ sưu tập</a><a href="#lien-he">Liên hệ</a></nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Your Story,<br>Your Charm</h1>
+      <p>Mỗi món trang sức là một câu chuyện riêng. Xem các mẫu mới nhất của tiệm vàng Kim Mỹ Di và chọn món hợp với bạn.</p>
+      <a class="btn" href="#mau">Xem mẫu trang sức</a><a class="btn ghost" href="#lien-he">Đặt lịch xem trực tiếp</a>
+    </div>
+    <div class="ring-art" aria-hidden="true">
+      <svg viewBox="0 0 100 100" fill="none" stroke="var(--gold)" stroke-width="3"><circle cx="50" cy="62" r="26"/><circle cx="50" cy="62" r="20" stroke-width="1.2"/><path d="M42 30l8-12 8 12-8 10z" fill="var(--champagne)"/></svg>
+    </div>
+  </section>
+
+  <section id="mau">
+    <h2 style="font-size:40px;margin-bottom:18px">Bộ sưu tập</h2>
+    <div class="tabs" id="tabs"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+</div>
+
+<section class="cta" id="lien-he">
+  <div class="wrap">
+    <h2>Chọn được mẫu ưng ý chưa?</h2>
+    <p>Gửi tên mẫu cho tiệm, chúng tôi sẽ tư vấn size, chất liệu và báo giá trong ngày.</p>
+    <a class="btn" id="zalo" href="https://zalo.me/0900000000" target="_blank" rel="noopener">Nhắn Zalo</a>
+    <a class="btn ghost" href="tel:0900000000">Gọi 0900 000 000</a>
+  </div>
+</section>
+<footer>© TIỆM VÀNG KIM MỸ DI. Your Story, Your Charm.</footer>
+
+<dialog id="dlg" aria-labelledby="mt">
+  <button class="x" aria-label="Đóng" id="close">×</button>
+  <div class="m"><div class="thumb" id="mi"></div>
+    <div class="body"><span class="tag" id="mc"></span><h2 id="mt"></h2><p id="md"></p>
+      <ul class="meta" id="mm"></ul><div class="price" id="mp" style="font-size:20px;margin-bottom:18px"></div>
+      <a class="btn" id="mz" target="_blank" rel="noopener">Hỏi mẫu này qua Zalo</a>
+    </div></div>
+</dialog>
+
 <script>
-const $=s=>document.querySelector(s),fmt=n=>(+n||0).toLocaleString('vi-VN')+'₫',K='kmd_v1';
-const CATS={L:'Chữ cái A–Z',h:'Trái tim',s:'Ngôi sao',f:'Hoa',a:'Động vật',y:'Biểu tượng',g:'Đá quý',t:'Theo chủ đề',x:'Độc quyền Kim Mỹ Di'};
-const raw={h:[['Tim vàng','heart','#e6c15a',180000],['Tim hồng','heart','#f0a9b8',210000],['Tim ngọc trai','heart','#f6f0e4',230000]],s:[['Sao vàng','star','#e6c15a',170000],['Sao hồng','star','#f0a9b8',190000]],f:[['Hoa anh đào','flower','#f6bccb',220000],['Hướng dương','flower','#f4c63a',220000],['Hoa trắng','flower','#fffaf0',200000]],a:[['Bướm','butterfly','#e6c15a',240000],['Mèo','cat','#e6c15a',250000],['Thỏ','rabbit','#f6f0e4',250000]],y:[['Vô cực','inf','#d4af37',160000],['Trăng khuyết','moon','#e6c15a',180000],['Vương miện','crown','#e6c15a',260000]],g:[['Kim cương','gem','#cfeaff',420000],['Ruby','gem','#d6334f',450000],['Lục bảo','gem','#2fa36b',450000]],t:[['Quà sinh nhật','gift','#f0a9b8',230000],['Tốt nghiệp','cap','#e6c15a',240000]],x:[['Logo KMĐ','kmd','#f0d98a',300000],['Hoa mai KMĐ','flower','#f4d35e',320000]]};
-const HOT=['h1','a1','g1','x1','LK','LM','f1','y1'];
-function seed(){const c=[];for(const ch of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ')c.push({id:'L'+ch,code:'KMD-L'+ch,name:'Chữ '+ch,cat:'L',k:'letter',t:ch,c:'#d9b860',price:120000,stock:30});
-for(const k in raw)raw[k].forEach((r,i)=>c.push({id:k+(i+1),code:'KMD-'+k.toUpperCase()+(i+1),name:r[0],cat:k,k:r[1],c:r[2],price:r[3],stock:20}));
-return{charms:c,chains:[{n:'Xích mảnh',st:'thin',p:650000},{n:'Xích đặc',st:'curb',p:900000},{n:'Dây dệt',st:'braid',p:450000},{n:'Dây da',st:'leather',p:350000}],mats:[{n:'Vàng 18K',c:'#d4af37',p:0},{n:'Vàng hồng',c:'#e0a98f',p:100000},{n:'Vàng trắng',c:'#d6d6dc',p:100000},{n:'Champagne',c:'#e6cf9e',p:50000}],designs:[],orders:[],cart:[]}}
-let DB;try{DB=JSON.parse(localStorage.getItem(K))}catch(e){}DB=DB||seed();
-const save=()=>{try{localStorage.setItem(K,JSON.stringify(DB))}catch(e){toast('Bộ nhớ trình duyệt đầy, hãy xóa bớt thiết kế đã lưu')}};
-const cm=id=>DB.charms.find(c=>c.id==id);
-const PRE=[{n:'Romantic Rose',items:['h2','f1','LM','LD','h1'],chain:0,mat:1},{n:'Golden Garden',items:['f2','a1','s1','f3','y2'],chain:1,mat:0},{n:'Lucky Star',items:['s1','g1','y1','s2','x1','g2'],chain:0,mat:3}];
-let S={chain:0,mat:0,size:17,items:[]},hist=[],fut=[],sel=-1,rep=false,cat='all',tab='1',zoom=0,D=null,adm=false,at='charm';
-function art(c){if(c.img)return `<image href="${c.img}" x="2" y="4" width="36" height="34"/>`;const d='#9a7a1e',v=c.c,a=`fill="${v}" stroke="${d}" stroke-width="1.2" stroke-linejoin="round"`;let b='';
-switch(c.k){case'letter':b=`<circle ${a} cx="20" cy="22" r="13"/><text x="20" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#fff" stroke="#8a6b14" stroke-width=".4">${c.t}</text>`;break;
-case'heart':b=`<path ${a} d="M20 36C4 24 6 11 14 11c3 0 5 2 6 4 1-2 3-4 6-4 8 0 10 13-6 25z"/>`;break;
-case'star':b=`<polygon ${a} points="20,8 24,18 35,18 26,25 30,35 20,29 10,35 14,25 5,18 16,18"/>`;break;
-case'flower':b=[0,72,144,216,288].map(r=>`<ellipse ${a} cx="20" cy="15" rx="5" ry="7" transform="rotate(${r} 20 22)"/>`).join('')+`<circle cx="20" cy="22" r="4" fill="#d4af37" stroke="${d}"/>`;break;
-case'butterfly':b=`<ellipse ${a} cx="12" cy="17" rx="8" ry="7"/><ellipse ${a} cx="28" cy="17" rx="8" ry="7"/><ellipse ${a} cx="13" cy="28" rx="6" ry="5"/><ellipse ${a} cx="27" cy="28" rx="6" ry="5"/><rect x="19" y="12" width="2" height="22" rx="1" fill="${d}"/>`;break;
-case'cat':b=`<path ${a} d="M9 8l7 6h8l7-6v16a11 11 0 0 1-22 0z"/><circle cx="15" cy="22" r="1.6" fill="${d}"/><circle cx="25" cy="22" r="1.6" fill="${d}"/>`;break;
-case'rabbit':b=`<ellipse ${a} cx="14" cy="12" rx="3.5" ry="8"/><ellipse ${a} cx="26" cy="12" rx="3.5" ry="8"/><circle ${a} cx="20" cy="27" r="10"/>`;break;
-case'inf':b=`<path d="M20 22c-4-7-12-7-12 0s8 7 12 0 12-7 12 0-8 7-12 0z" fill="none" stroke="${v}" stroke-width="4"/>`;break;
-case'moon':b=`<path ${a} d="M27 9A13 13 0 1 0 27 35 10 10 0 0 1 27 9z"/>`;break;
-case'crown':b=`<polygon ${a} points="6,32 8,13 15,22 20,10 25,22 32,13 34,32"/>`;break;
-case'gem':b=`<polygon ${a} points="20,35 6,17 12,9 28,9 34,17"/><path d="M6 17h28M12 9l8 26 8-26" stroke="${d}" fill="none" stroke-width=".8"/>`;break;
-case'gift':b=`<rect ${a} x="7" y="18" width="26" height="17"/><rect ${a} x="5" y="12" width="30" height="7"/><rect x="18" y="12" width="4" height="23" fill="#fff" opacity=".7"/>`;break;
-case'cap':b=`<polygon ${a} points="20,10 36,18 20,26 4,18"/><path ${a} d="M10 22v7c6 5 14 5 20 0v-7"/>`;break;
-case'kmd':b=`<circle ${a} cx="20" cy="22" r="14"/><circle cx="20" cy="22" r="11" fill="none" stroke="${d}" stroke-width=".7"/><text x="20" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#7a5c10">KMĐ</text>`}
-return `<circle cx="20" cy="4.5" r="3" fill="none" stroke="#b8941f" stroke-width="1.4"/>`+b}
-const pos=(i,n)=>{const sp=Math.min(300,n*34),a=(-90-sp/2+sp*(i+.5)/n)*Math.PI/180;return[200+130*Math.cos(a),200+130*Math.sin(a)]};
-function brSVG(s,o={}){const m=DB.mats[s.mat]||DB.mats[0],ch=DB.chains[s.chain]||DB.chains[0],n=s.items.length,w={thin:3,leather:7,braid:6,curb:8}[ch.st]||5,da={thin:'5 2',curb:'10 3',braid:'3 3'}[ch.st]||'';
-let g=`<circle cx="200" cy="200" r="130" fill="none" stroke="${ch.st=='leather'?'#8b5e3c':m.c}" stroke-width="${w}"/>`+(da?`<circle cx="200" cy="200" r="130" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="${w/2}" stroke-dasharray="${da}"/>`:'')+`<rect x="192" y="326" width="16" height="10" rx="3" fill="${m.c}" stroke="#9a7a1e"/>`;
-s.items.forEach((id,i)=>{const c=cm(id);if(!c)return;const[x,y]=(D&&o.live&&D.i==i)?[D.x,D.y]:pos(i,n);g+=`<svg class="ch${o.live&&sel===i?' sel':''}" data-i="${i}" x="${x-25}" y="${y-6}" width="50" height="50" viewBox="0 0 40 40" overflow="visible">${art(c)}</svg>`});return g}
-const mini=s=>`<svg viewBox="0 0 400 400">${brSVG(s)}</svg>`;
-const total=s=>(DB.chains[s.chain]||{p:0}).p+(DB.mats[s.mat]||{p:0}).p+s.items.reduce((t,i)=>t+(cm(i)?cm(i).price:0),0);
-const tile=c=>`<button class="tile" draggable="true" data-a="pick" data-v="${c.id}" ${c.stock<1?'disabled':''}><svg viewBox="0 0 40 40">${art(c)}</svg><b>${c.name}</b><small>${c.code}<br>${fmt(c.price)}${c.stock<1?' · Hết':''}</small></button>`;
-function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)}
-const snap=()=>JSON.stringify(S);
-function mut(f){hist.push(snap());if(hist.length>60)hist.shift();fut=[];f();rcv();rb5()}
-function add(id,at){const c=cm(id);if(!c)return;if(S.items.filter(x=>x==id).length>=c.stock)return toast('Đã hết số lượng tồn kho');
-if(rep&&sel>=0){mut(()=>S.items[sel]=id);rep=false;return}
-if(S.items.length>=20)return toast('Tối đa 20 charm');mut(()=>{at==null?S.items.push(id):S.items.splice(at,0,id)})}
-const NAV=[['home','Trang chủ'],['collection','Bộ sưu tập'],['charm','Charm'],['design','Thiết kế vòng tay'],['about','Về chúng tôi'],['contact','Liên hệ']];
-function go(v){location.hash=v}
-function route(){const v=(location.hash||'#home').slice(1),V={home,collection,charm,design,about,contact,cart,admin};const f=V[v]||home;
-$('#nav').innerHTML=NAV.map(n=>`<a class="${n[0]==v?'on':''}" onclick="go('${n[0]}')">${n[1]}</a>`).join('');$('#cc').textContent=DB.cart.length;$('#app').innerHTML=f();window.scrollTo(0,0);if(v=='design')rall()}
-addEventListener('hashchange',route);
-const hotC=()=>HOT.map(cm).filter(Boolean);
-const presetCard=(p,i)=>`<div class="card"><div>${mini(p)}</div><h3>${p.n}</h3><small>${fmt(total(p))}</small><br><button class="btn s o" data-a="usePre" data-v="${i}">Dùng mẫu này</button></div>`;
-function home(){return `<div class="hero"><div><small style="letter-spacing:.3em">TIỆM VÀNG KIM MỸ DI</small><h1>Your Story,<br>Your Charm</h1><p>Tự tay thiết kế chiếc vòng vàng mang câu chuyện của riêng bạn: chọn dây, chọn charm, kéo thả theo ý thích.</p><button class="btn" onclick="go('design')">CREATE YOUR BRACELET</button></div><div>${mini(PRE[1])}</div></div>
-<section><h2>Vòng tay nổi bật</h2><div class="pre">${PRE.map(presetCard).join('')}</div></section>
-<section><h2>Charm bán chạy</h2><div class="grid">${hotC().map(c=>tile(c).replace('data-a="pick"','data-a="goAdd"')).join('')}</div></section>`}
-function collection(){return `<section><h2>Bộ sưu tập</h2><div class="pre">${PRE.map(presetCard).join('')}</div></section><section><h2>Thiết kế đã lưu</h2>${DB.designs.length?`<div class="pre">${DB.designs.map((d,i)=>`<div class="card">${d.thumb?`<img src="${d.thumb}" style="width:100%;border-radius:10px">`:mini(d.s)}<h3>${d.name}</h3><small>${fmt(total(d.s))}</small><br><button class="btn s o" data-a="loadD" data-v="${i}">Mở</button> <button class="x" data-a="delD" data-v="${i}">✕</button></div>`).join('')}</div>`:'<p style="text-align:center;color:var(--mut)">Chưa có thiết kế nào. Hãy tạo vòng đầu tiên của bạn.</p>'}</section>`}
-function charm(){return `<section><h2>Thư viện Charm</h2><div class="chips"><button class="chip ${cat=='all'?'on':''}" data-a="cat" data-v="all">Tất cả</button>${Object.entries(CATS).map(([k,n])=>`<button class="chip ${cat==k?'on':''}" data-a="cat" data-v="${k}">${n}</button>`).join('')}</div><div class="grid">${DB.charms.filter(c=>cat=='all'||c.cat==cat).map(c=>tile(c).replace('data-a="pick"','data-a="goAdd"')).join('')}</div><p style="text-align:center"><small>Chạm vào charm để thêm vào vòng.</small></p></section>`}
-function about(){return `<section style="max-width:680px;margin:30px auto;text-align:center"><h2>Về Kim Mỹ Di</h2><p>Tiệm Vàng Kim Mỹ Di mang đến trang sức vàng tinh tế dành cho những cô gái yêu sự duyên dáng. Mỗi charm là một kỷ niệm, mỗi chiếc vòng là một câu chuyện riêng. Chúng tôi tin món trang sức đẹp nhất là món bạn tự tay thiết kế.</p></section>`}
-function contact(){return `<section style="max-width:520px;margin:30px auto;text-align:center"><h2>Liên hệ</h2><p>Gửi thiết kế của bạn ở trang thiết kế, cửa hàng sẽ liên hệ tư vấn và xác nhận đơn.</p><p>📍 Địa chỉ: (102r An Dương Vương Phường An Đông Thành Phố Hồ Chí Minh)<br>📞 Hotline / Zalo: (0922393839)<br>🕘 Giờ mở cửa: 8:00 – 18:00 mỗi ngày</p></section>`}
-function cart(){return `<section><h2>Giỏ hàng</h2>${DB.cart.length?DB.cart.map((d,i)=>`<div class="card" style="display:flex;gap:10px;align-items:center;margin:8px 0;text-align:left"><img src="${d.thumb}" width="80" style="border-radius:8px"><div style="flex:1"><b>${d.name}</b><br><small>${DB.chains[d.s.chain].n} · ${DB.mats[d.s.mat].n} · ${d.s.size}cm · ${d.s.items.length} charm</small></div><b>${fmt(total(d.s))}</b><button class="x" data-a="delCart" data-v="${i}">✕</button></div>`).join('')+`<div class="tot">Tổng: ${fmt(DB.cart.reduce((t,d)=>t+total(d.s),0))}</div><div style="text-align:right"><button class="btn" data-a="orderCart">Gửi đơn cho cửa hàng</button></div>`:'<p style="text-align:center;color:var(--mut)">Giỏ hàng đang trống.</p>'}</section>`}
-function design(){return `<div class="steps" id="st">${['Chọn vòng','Chọn charm','Gắn charm','Xem trước','Giá & đặt hàng'].map((t,i)=>`<button data-a="tab" data-v="${i+1}">${i+1}. ${t}</button>`).join('')}</div><div id="dz" data-t="1"><div><div class="pn blk" id="b1"></div><div class="pn blk" id="b2" style="margin-top:12px"></div></div><div id="cvw"><svg id="cv"></svg><div class="tb"><button class="btn s o" data-a="undo">↶ Undo</button><button class="btn s o" data-a="redo">↷ Redo</button><button class="btn s o" data-a="reset">Reset</button><button class="btn s o" data-a="zoom">🔍 Phóng to</button><button class="btn s" data-a="saveD">Save My Design</button></div><p style="text-align:center;margin:6px"><small>Kéo thả charm để đổi vị trí · chạm charm để chọn xóa/thay</small></p></div><div class="pn blk" id="b5"></div></div>`}
-const rall=()=>{rb1();rb2();rcv();rb5();$('#dz').dataset.t=tab;document.querySelectorAll('#st button').forEach(b=>b.classList.toggle('on',b.dataset.v==tab))};
-function rb1(){$('#b1').innerHTML=`<h3>1. Chọn vòng</h3><div class="opt">${DB.chains.map((c,i)=>`<button class="chip ${S.chain==i?'on':''}" data-a="chain" data-v="${i}">${c.n} · ${fmt(c.p)}</button>`).join('')}</div><h3>Chất liệu & màu</h3><div class="opt">${DB.mats.map((m,i)=>`<div class="sw ${S.mat==i?'on':''}" title="${m.n} (+${fmt(m.p)})" style="background:${m.c}" data-a="mat" data-v="${i}"></div>`).join('')}</div><small>${DB.mats[S.mat].n}</small><h3>Kích thước</h3><div class="opt">${[15,16,17,18,19].map(z=>`<button class="chip ${S.size==z?'on':''}" data-a="size" data-v="${z}">${z} cm</button>`).join('')}</div>`}
-function rb2(){$('#b2').innerHTML=`<h3>2. Chọn charm</h3><div class="chips"><button class="chip ${cat=='all'?'on':''}" data-a="cat2" data-v="all">Tất cả</button>${Object.entries(CATS).map(([k,n])=>`<button class="chip ${cat==k?'on':''}" data-a="cat2" data-v="${k}">${n}</button>`).join('')}</div><div class="lib">${DB.charms.filter(c=>cat=='all'||c.cat==cat).map(tile).join('')}</div>${rep?'<small>Chọn charm mới để thay thế…</small>':''}`}
-function rcv(){const e=$('#cv');if(!e)return;e.setAttribute('viewBox',zoom?'40 40 320 320':'0 0 400 400');e.innerHTML=`<circle cx="200" cy="200" r="190" fill="var(--g2)" opacity=".35"/>`+(S.items.length?'':`<text x="200" y="205" text-anchor="middle" fill="var(--mut)" font-size="14">Chạm hoặc kéo charm vào đây</text>`)+brSVG(S,{live:1})}
-function rb5(){const e=$('#b5');if(!e)return;const ch=DB.chains[S.chain],m=DB.mats[S.mat];e.innerHTML=`<h3>Charm đã chọn</h3><div class="row"><div><b>${ch.n}</b> · ${m.n} · ${S.size}cm</div><b>${fmt(ch.p+m.p)}</b></div>${S.items.map((id,i)=>{const c=cm(id);return `<div class="row"><svg viewBox="0 0 40 40">${art(c)}</svg><div>${c.name}<br><small>${c.code}</small></div><span>${fmt(c.price)}</span><button class="x" title="Thay" data-a="repl" data-v="${i}">⟳</button><button class="x" title="Xóa" data-a="del" data-v="${i}">✕</button></div>`}).join('')||'<small>Chưa có charm nào.</small>'}<div class="tot">${fmt(total(S))}</div><button class="btn" style="width:100%;margin:3px 0" data-a="toCart" ${S.items.length?'':'disabled'}>Thêm vào giỏ hàng</button><button class="btn o" style="width:100%;margin:3px 0" data-a="sendNow" ${S.items.length?'':'disabled'}>Gửi thiết kế đến cửa hàng</button>`}
-function png(s){return new Promise(r=>{const x=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"><rect width="400" height="400" fill="#fbf7ef"/>${brSVG(s)}</svg>`,i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=c.height=360;c.getContext('2d').drawImage(i,0,0,360,360);try{r(c.toDataURL('image/jpeg',.75))}catch(e){r('')}};i.onerror=()=>r('');i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(x)})}
-const cp=o=>JSON.parse(JSON.stringify(o));
-function form(list,fromCart){$('#dlg').innerHTML=`<h3>Gửi thiết kế cho cửa hàng</h3><p><small>Cửa hàng sẽ liên hệ tư vấn và xác nhận đơn. Tổng: <b>${fmt(list.reduce((t,d)=>t+total(d.s),0))}</b></small></p><input id="fn" placeholder="Họ và tên"><input id="fp" placeholder="Số điện thoại / Zalo" inputmode="tel"><textarea id="fnote" rows="2" placeholder="Ghi chú"></textarea><div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px"><button class="btn s o" onclick="$('#dlg').close()">Hủy</button><button class="btn s" id="fs">Gửi</button></div>`;$('#dlg').showModal();
-$('#fs').onclick=()=>{const n=$('#fn').value.trim(),p=$('#fp').value.trim();if(!n||!p)return toast('Vui lòng nhập tên và số điện thoại');list.forEach(d=>{DB.orders.push({id:'DH'+Date.now().toString().slice(-6)+Math.floor(Math.random()*90+10),name:n,phone:p,note:$('#fnote').value,s:cp(d.s),thumb:d.thumb,total:total(d.s),st:'Chờ tư vấn',date:new Date().toLocaleString('vi-VN')});d.s.items.forEach(id=>{const c=cm(id);if(c&&c.stock>0)c.stock--})});if(fromCart)DB.cart=[];save();$('#dlg').close();toast('Đã gửi thiết kế cho cửa hàng');route()}}
-const A={
-pick:(v)=>add(v),goAdd:v=>{add(v);go('design')},
-cat:v=>{cat=v;route()},cat2:v=>{cat=v;rb2()},tab:v=>{tab=v;$('#dz').dataset.t={1:1,2:2,3:2,4:2,5:5}[v];document.querySelectorAll('#st button').forEach(b=>b.classList.toggle('on',b.dataset.v==v));if(v==4)$('#cvw').scrollIntoView({behavior:'smooth'})},
-chain:v=>{mut(()=>S.chain=+v);rb1()},mat:v=>{mut(()=>S.mat=+v);rb1()},size:v=>{mut(()=>S.size=+v);rb1()},
-undo:()=>{if(!hist.length)return;fut.push(snap());S=JSON.parse(hist.pop());sel=-1;rall()},redo:()=>{if(!fut.length)return;hist.push(snap());S=JSON.parse(fut.pop());sel=-1;rall()},
-reset:()=>{if(S.items.length)mut(()=>{S.items=[]});sel=-1;rb1()},zoom:(v,t)=>{zoom=!zoom;t.textContent=zoom?'🔍 Thu nhỏ':'🔍 Phóng to';rcv()},
-del:v=>{mut(()=>S.items.splice(+v,1));sel=-1},repl:v=>{sel=+v;rep=true;tab='2';rall();toast('Chọn charm mới để thay thế')},
-saveD:async()=>{if(!S.items.length)return toast('Hãy thêm charm trước');DB.designs.push({name:'Thiết kế '+new Date().toLocaleDateString('vi-VN'),s:cp(S),thumb:await png(S)});save();toast('Đã lưu thiết kế')},
-toCart:async()=>{DB.cart.push({name:'Vòng tay custom #'+(DB.cart.length+1),s:cp(S),thumb:await png(S)});save();$('#cc').textContent=DB.cart.length;toast('Đã thêm vào giỏ hàng')},
-sendNow:async()=>form([{s:cp(S),thumb:await png(S)}],false),orderCart:()=>form(DB.cart,true),
-delCart:v=>{DB.cart.splice(+v,1);save();route()},delD:v=>{DB.designs.splice(+v,1);save();route()},loadD:v=>{S=cp(DB.designs[v].s);hist=[];fut=[];go('design')},
-usePre:v=>{const p=PRE[v];S={chain:p.chain,mat:p.mat,size:17,items:[...p.items]};hist=[];fut=[];go('design')},
-atab:v=>{at=v;route()},
-adel:v=>{DB.charms=DB.charms.filter(c=>c.id!=v);save();route()},
-aadd:()=>{const n=$('#an').value.trim();if(!n)return toast('Nhập tên charm');const f=$('#af').files[0],mk=img=>{DB.charms.push({id:'u'+Date.now(),code:'KMD-'+Date.now().toString().slice(-5),name:n,cat:$('#ac').value,k:'heart',c:'#e6c15a',img,price:+$('#ap').value||0,stock:+$('#as').value||0});save();route()};if(f){const r=new FileReader();r.onload=()=>mk(r.result);r.readAsDataURL(f)}else mk('')},
-achain:()=>{const n=$('#cn').value.trim();if(n){DB.chains.push({n,st:$('#cs').value,p:+$('#cpz').value||0});save();route()}},
-aodel:v=>{DB.orders=DB.orders.filter(o=>o.id!=v);save();route()},
-unlock:()=>{if($('#pin').value=='1234'){adm=true;route()}else toast('Sai mã PIN')}};
-document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t||t.dataset.a=='pick'&&e.detail==0&&0)return;const a=t.dataset.a;if(a=='pick'&&t.closest('.lib')&&D)return;A[a]&&A[a](t.dataset.v,t,e)});
-document.addEventListener('change',e=>{const t=e.target,c=t.dataset;if(c.f){const o=DB.charms.find(x=>x.id==c.id);o[c.f]=+t.value;save()}if(c.cp){DB.chains[c.i].p=+t.value;save()}if(c.mp){DB.mats[c.i].p=+t.value;save()}if(c.os){DB.orders.find(o=>o.id==c.id).st=t.value;save()}});
-document.addEventListener('dragstart',e=>{const t=e.target.closest('[data-a="pick"]');if(t)e.dataTransfer.setData('text/plain',t.dataset.v)});
-document.addEventListener('dragover',e=>{if(e.target.closest&&e.target.closest('#cv'))e.preventDefault()});
-document.addEventListener('drop',e=>{if(!e.target.closest||!e.target.closest('#cv'))return;e.preventDefault();const id=e.dataTransfer.getData('text/plain');if(id)add(id,S.items.length?slotAt(pt(e),S.items.length+1):null)});
-function pt(e){const s=$('#cv'),p=s.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(s.getScreenCTM().inverse())}
-function slotAt(p,n){let b=0,bd=1e9;for(let i=0;i<n;i++){const q=pos(i,n),d=(q[0]-p.x)**2+(q[1]-p.y)**2;if(d<bd){bd=d;b=i}}return b}
-document.addEventListener('pointerdown',e=>{const g=e.target.closest&&e.target.closest('#cv .ch');if(!g)return;const i=+g.dataset.i,p=pt(e);D={i,x:p.x,y:p.y,pre:snap(),mv:0,sx:e.clientX,sy:e.clientY};e.preventDefault()});
-document.addEventListener('pointermove',e=>{if(!D)return;if(!D.mv&&Math.hypot(e.clientX-D.sx,e.clientY-D.sy)<6)return;D.mv=1;const p=pt(e);D.x=p.x;D.y=p.y;const k=slotAt(p,S.items.length);if(k!==D.i){const [it]=S.items.splice(D.i,1);S.items.splice(k,0,it);D.i=k}rcv()});
-document.addEventListener('pointerup',()=>{if(!D)return;const d=D;D=null;if(d.mv){if(d.pre!==snap()){hist.push(d.pre);fut=[]}sel=-1}else sel=sel===d.i?-1:d.i;rcv();rb5();if(!d.mv&&sel>=0)toast('Đã chọn · dùng ⟳ hoặc ✕ ở bước 5 để thay/xóa')});
-function admin(){if(!adm)return `<section style="max-width:320px;margin:40px auto;text-align:center"><h2>Quản trị</h2><input id="pin" type="password" placeholder="Mã PIN"><button class="btn" data-a="unlock">Đăng nhập</button></section>`;
-const tabs=`<div class="chips">${[['charm','Charm & tồn kho'],['chain','Dây & chất liệu'],['order','Đơn hàng ('+DB.orders.length+')']].map(t=>`<button class="chip ${at==t[0]?'on':''}" data-a="atab" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>`;let b='';
-if(at=='charm')b=`<div class="pn" style="margin-bottom:10px"><b>Thêm charm</b><input id="an" placeholder="Tên charm"><select id="ac">${Object.entries(CATS).map(([k,n])=>`<option value="${k}">${n}</option>`).join('')}</select><input id="ap" type="number" placeholder="Giá"><input id="as" type="number" placeholder="Tồn kho"><input id="af" type="file" accept="image/png"><small>Ảnh PNG nền trong suốt (không bắt buộc)</small><br><button class="btn s" data-a="aadd">Thêm</button></div><div style="overflow:auto"><table><tr><th></th><th>Mã / tên</th><th>Giá</th><th>Tồn</th><th></th></tr>${DB.charms.map(c=>`<tr><td><svg width="28" height="28" viewBox="0 0 40 40">${art(c)}</svg></td><td>${c.code}<br>${c.name}</td><td><input type="number" value="${c.price}" data-f="price" data-id="${c.id}"></td><td><input type="number" value="${c.stock}" data-f="stock" data-id="${c.id}"></td><td><button class="x" data-a="adel" data-v="${c.id}">🗑</button></td></tr>`).join('')}</table></div>`;
-if(at=='chain')b=`<div class="pn"><b>Loại dây</b><table>${DB.chains.map((c,i)=>`<tr><td>${c.n}</td><td><input type="number" value="${c.p}" data-cp="1" data-i="${i}"></td></tr>`).join('')}</table><input id="cn" placeholder="Tên dây mới"><select id="cs"><option value="thin">Xích mảnh</option><option value="curb">Xích đặc</option><option value="braid">Dây dệt</option><option value="leather">Dây da</option></select><input id="cpz" type="number" placeholder="Giá"><button class="btn s" data-a="achain">Thêm dây</button><br><br><b>Chất liệu (phụ thu)</b><table>${DB.mats.map((m,i)=>`<tr><td>${m.n}</td><td><input type="number" value="${m.p}" data-mp="1" data-i="${i}"></td></tr>`).join('')}</table></div>`;
-if(at=='order')b=DB.orders.slice().reverse().map(o=>`<div class="card" style="display:flex;gap:10px;margin:8px 0;text-align:left;flex-wrap:wrap"><img src="${o.thumb}" width="110" style="border-radius:8px"><div style="flex:1;min-width:180px"><b>${o.id}</b> · ${o.date}<br>${o.name} · ${o.phone}<br><small>${DB.chains[o.s.chain]?DB.chains[o.s.chain].n:''} · ${o.s.size}cm<br>${o.s.items.map(i=>cm(i)?cm(i).code:i).join(', ')}<br>${o.note||''}</small><br><b>${fmt(o.total)}</b></div><div><select data-os="1" data-id="${o.id}">${['Chờ tư vấn','Đã xác nhận','Đang làm','Hoàn tất','Hủy'].map(s=>`<option ${s==o.st?'selected':''}>${s}</option>`).join('')}</select><button class="x" data-a="aodel" data-v="${o.id}">🗑</button></div></div>`).join('')||'<p>Chưa có đơn hàng.</p>';
-return `<section><h2>Quản trị cửa hàng</h2>${tabs}${b}</section>`}
-route();
-</script></body></html>
+/* ====== CHỈNH SỬA TẠI ĐÂY ======
+   - Thêm/sửa mẫu trong mảng ITEMS. Muốn dùng ảnh thật: điền đường dẫn vào "img" (ví dụ "anh/nhan-01.jpg").
+   - Đổi số Zalo/điện thoại ở biến ZALO và trong thẻ <a> phía trên. */
+const ZALO = "https://zalo.me/0900000000";
+const ITEMS = [
+ {name:"Nhẫn Hoa Mai",cat:"Nhẫn",price:"6.800.000đ",mat:"Vàng 18K",desc:"Nhẫn đính đá nhỏ theo cánh hoa mai, thanh mảnh, hợp đeo hằng ngày.",img:""},
+ {name:"Nhẫn Trăng Non",cat:"Nhẫn",price:"Liên hệ",mat:"Vàng 24K",desc:"Dáng cong như trăng khuyết, bề mặt bóng gương.",img:""},
+ {name:"Dây chuyền Giọt Sương",cat:"Dây chuyền",price:"9.500.000đ",mat:"Vàng 18K",desc:"Mặt dây giọt nước đính đá, dây dài 45 cm.",img:""},
+ {name:"Dây chuyền Trái Tim Nhỏ",cat:"Dây chuyền",price:"4.200.000đ",mat:"Vàng 14K",desc:"Mặt dây tim nhỏ xinh, phù hợp làm quà tặng.",img:""},
+ {name:"Lắc tay Dây Tơ",cat:"Lắc tay",price:"7.300.000đ",mat:"Vàng 18K",desc:"Lắc mảnh, mắt xích tinh tế, có thể gắn thêm charm.",img:""},
+ {name:"Lắc tay Câu Chuyện Của Bạn",cat:"Lắc tay",price:"Liên hệ",mat:"Vàng 18K",desc:"Vòng tay charm tự thiết kế, chọn charm theo kỷ niệm của riêng bạn.",img:""},
+ {name:"Bông tai Ngọc Trai",cat:"Bông tai",price:"5.600.000đ",mat:"Vàng 18K",desc:"Bông tai nụ đính ngọc trai, nhẹ và thanh lịch.",img:""},
+ {name:"Bông tai Cánh Bướm",cat:"Bông tai",price:"3.900.000đ",mat:"Vàng 14K",desc:"Hình cánh bướm nhỏ, chuyển động nhẹ khi đeo.",img:""},
+ {name:"Charm Ngôi Sao",cat:"Charm",price:"1.200.000đ",mat:"Vàng 18K",desc:"Charm ngôi sao, gắn được vào lắc tay và dây chuyền.",img:""},
+ {name:"Charm Chữ Cái",cat:"Charm",price:"1.500.000đ",mat:"Vàng 18K",desc:"Khắc chữ cái đầu tên bạn hoặc người thân.",img:""}
+];
+const ICONS = {
+ "Nhẫn":'<circle cx="50" cy="62" r="24"/><path d="M42 32l8-12 8 12-8 9z"/>',
+ "Dây chuyền":'<path d="M18 22c4 34 60 34 64 0"/><path d="M50 62l8 10-8 12-8-12z"/>',
+ "Lắc tay":'<ellipse cx="50" cy="52" rx="32" ry="22"/><circle cx="50" cy="74" r="6"/>',
+ "Bông tai":'<circle cx="50" cy="26" r="5"/><path d="M50 31v14"/><circle cx="50" cy="62" r="15"/>',
+ "Charm":'<path d="M50 18l9 22 24 2-18 16 6 24-21-13-21 13 6-24-18-16 24-2z"/>'
+};
+const svg = c => `<svg viewBox="0 0 100 100" fill="none" stroke="var(--gold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[c]}</svg>`;
+const pic = it => it.img ? `<img src="${it.img}" alt="${it.name}" loading="lazy">` : svg(it.cat);
+const cats = ["Tất cả",...new Set(ITEMS.map(i=>i.cat))];
+const tabs = document.getElementById("tabs"), grid = document.getElementById("grid"), dlg = document.getElementById("dlg");
+let cur = "Tất cả";
+function draw(){
+  tabs.innerHTML = cats.map(c=>`<button class="tab" aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join("");
+  grid.innerHTML = ITEMS.map((it,i)=>({it,i})).filter(o=>cur==="Tất cả"||o.it.cat===cur).map(({it,i})=>
+    `<button class="card" data-i="${i}"><div class="thumb">${pic(it)}</div><div class="info"><h3>${it.name}</h3><span>${it.cat} · ${it.mat}</span><div class="price">${it.price}</div></div></button>`).join("");
+}
+tabs.addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){cur=b.dataset.c;draw();}});
+grid.addEventListener("click",e=>{
+  const b=e.target.closest(".card"); if(!b) return; const it=ITEMS[b.dataset.i];
+  mi.innerHTML=pic(it); mc.textContent=it.cat; mt.textContent=it.name; md.textContent=it.desc;
+  mm.innerHTML=`<li>Chất liệu: ${it.mat}</li><li>Loại: ${it.cat}</li><li>Bảo hành: làm sạch và đánh bóng miễn phí</li>`;
+  mp.textContent=it.price; mz.href=ZALO; dlg.showModal();
+});
+close.onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close();});
+draw();
+</script>
+</body>
+</html>
